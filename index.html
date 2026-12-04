@@ -1195,7 +1195,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <h3 id="プライバシーとサポート">プライバシーとサポート</h3>
 <details>
 <summary>Q. アプリが外部に送る情報はありますか？</summary>
-<p>A. 閲覧しているページの内容や、履歴・ブックマークの一覧を、開発者や第三者に送ることはありません（Pro の iCloud 同期をオンにしたときに、あなた自身の iCloud に保存する場合を除きます）。開発者はアプリのためのサーバーを持っていません。アプリ自身が行う通信は次の 8 つです。</p>
+<p>A. 閲覧しているページの内容や、履歴・ブックマークの一覧を、開発者や第三者に送ることはありません（Pro の iCloud 同期をオンにしたときに、あなた自身の iCloud に保存する場合を除きます）。開発者はアプリのためのサーバーを持っていません。アプリ自身が行う通信は次の 9 つです。</p>
 <ul>
 <li>検索候補: アドレスバーと、いつものサイトの検索窓に入力中の文字を Google に送って候補を取得します</li>
 <li>トレンド: いつものサイトの上部に出す見出しを Yahoo! ニュースから取得します（Pro の X トレンドでは X から。バージョン 1.13 までは、X から取れないときにトレンドの一覧サイト getdaytrends.com を読み取ります）</li>
@@ -1205,6 +1205,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <li>購入の確認: Bifrost Pro の購入状況を、iOS の仕組みを通して App Store に問い合わせます（Apple とのやり取りで、開発者には送られません）</li>
 <li>iCloud 同期（Pro）: オンにしたときだけ、ブックマークと「いつものサイト」（バージョン 1.17 以降は、新着記事に登録したサイトも）を、あなたの iCloud（Apple の CloudKit の個人用データベース）に保存し、同じ Apple Account の端末と同期します（Apple とのやり取りで、開発者には送られず、開発者は中身を見られません）</li>
 <li>新着記事（バージョン 1.17 以降。設定でオンにしたときだけ）: いつものサイトに出す新着記事のために、あなたが登録したサイトの更新情報（RSS / Atom のフィード）と、記事の写真を、各サイトから直接取得します。取得先のサイトには、ふつうにそのサイトを開いたときと同じく、アクセスしたこと（端末の IP アドレスなど）が伝わります。登録したサイトと取得した記事は端末の中に保存し（登録したサイトは、Pro の iCloud 同期をオンにしたときは、あなた自身の iCloud にも保存します）、開発者や第三者には送りません。更新情報の最初の要求には Cookie を付けませんが、サイトが別のアドレスへ転送した場合と、記事の写真を読み込む場合は、iOS が覚えているそのアドレスの Cookie（Bifrost で開いたサイトのログインの Cookie を含むことがあります）が付き、写真の応答の Cookie は保存されることがあります。プライベートモードのタブを開いているときも取得します（開いた記事の記録は残しません）。設定で「よく見るサイトを自動で追加」もオンにしたときは、閲覧履歴から端末の中で選んだ、よく見るサイトのトップページ・配信・robots.txt も、同じように各サイトから直接取得します（閲覧履歴は送りません。確認は、選んだ間隔（既定は 24 時間。3 時間にもできます）に 1 回までです。仕様は「<a href="#auto-add">よく見るサイトを自動で追加</a>」の項をご覧ください）</li>
+<li>新しいバージョンの確認（バージョン 1.19 以降）: 設定を開いたときに、Bifrost の最新のバージョンの番号を、App Store の公開の問い合わせ（Apple）から取得します。お使いのバージョンが古いときは、設定と使い方ガイドの「要望・不具合を送る」を押したあとに、更新をおすすめすることがあります。問い合わせには、アプリの ID・国の指定・今の時刻が入ります。Cookie は送らず、端末やアカウントを特定する情報は付けません。Apple には、ふつうの通信と同じく、IP アドレスなどが伝わります。開発者には何も届きません</li>
 </ul>
 <p>購入の確認と iCloud 同期、新着記事の Cookie（上の一覧）を除き、端末やアカウントを特定する情報は付けません。</p>
 <p>ページ全体の翻訳（iOS 18 以上。バージョン 1.16 以降）は、Apple の翻訳の仕組みを使って端末の中で行います。ページの内容をアプリが外部に送ることはありません。初めて使う言語では、iOS が翻訳用の言語データをダウンロードします（確認の画面が出ます）。Apple の文書によると、Apple は翻訳機能の利用状況や性能の統計（アプリのバンドル ID と翻訳元・翻訳先の言語を含む）を集めることがありますが、翻訳する内容は含まれません。</p>
@@ -1368,7 +1369,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Privacy</p>
 <h2 id="privacy-policy">Privacy Policy</h2>
-<p>Last updated: 2026-11-24</p>
+<p>Last updated: 2026-12-04</p>
 </div>
 <div class="policy" data-w>
 <p>Bifrost (the “App”) is a web browser developed for iOS.</p>
@@ -1421,6 +1422,11 @@ the site’s robots.txt disallows. Like any visit, a request tells the site that
 The App does not attach cookies to these requests, except where iOS attaches them after a redirect, as described under New
 Articles. It does not search while Private Mode is on, and the automatic check does not run in Low Power Mode (a search that
 you start yourself, such as the first one, does).</li>
+  <li><strong>Update check (from version 1.19)</strong>: when you open Settings, the App asks Apple’s public App Store lookup service for the latest
+version number of Bifrost, so that it can suggest updating when you open “要望・不具合を送る” with an older version. The request
+contains the App’s store ID, a country code and the current time (to avoid old cached answers). No cookies are sent and nothing
+that identifies your device or account is attached. As with any internet request, Apple can see, for example, your IP address and
+the App’s name. This is handled by Apple; nothing is sent to the developer.</li>
 </ul>
 <h3 id="web-content">Web Content</h3>
 <p>The App allows the user to access third-party websites. The privacy practices of those websites are governed by their own privacy
