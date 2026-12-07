@@ -310,6 +310,21 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 .foot-note { max-width: 780px; margin-top: 8px; padding: 16px 18px; border-radius: 18px; border: 1px dashed var(--line); }
 .foot-note > p { margin: 4px 0; }
 
+/* ご要望にお応えした項目の印（★）と、見えない読み上げの文、一覧へのリンク */
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.req-mark { color: var(--num); font-weight: 800; }
+.upd li.req { position: relative; list-style: none; }
+.upd li.req > .req-mark { position: absolute; left: -1.25em; width: 1em; text-align: center; }
+.more-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; }
+.more-link::after { content: ""; flex: none; width: 7px; height: 7px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); }
+
+/* ご意見を募集しているまとまり（状況のカードの後ろ。見出しと導入を付けて、いきなり始まらないようにする） */
+.status-lead { grid-column: 1 / -1; margin: 24px 0 0; padding: 2px 0 2px 16px; border-left: 4px solid var(--st-hold); }
+.status-lead h3 { margin: 0 0 8px; font-size: 20px; font-weight: 800; line-height: 1.45; }
+.status-lead h3, .status-lead p { max-width: 780px; }
+.status-lead p { margin: 8px 0; }
+.status-lead > :last-child { margin-bottom: 0; }
+
 /* よくある質問 */
 .faq-index { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; padding: 0; list-style: none; }
 .faq-index a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; font-weight: 700; text-decoration: none; }
@@ -425,14 +440,19 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
     <h2 id="news-title">お知らせ</h2>
     <ul class="news-list">
       <li>
-        <time datetime="2026-12-05">2026-12-05</time>
-        <span class="pill">1.19</span>
-        <p>アドレスバーを下に表示する設定や、タブ一覧の見せ方の設定、右端をタップしてその位置へ飛ぶ操作などを加えました。サイトのダーク表示の色調は、もともと暗いサイトにも掛けられるようになりました。設定の画面も短くまとめ、Pro の「バックグラウンドで再生」で動画が止まる不具合などを直しました。<a href="#updates">最新のアップデート</a></p>
+        <time datetime="2026-12-07">2026-12-07</time>
+        <span class="pill">ご意見募集</span>
+        <p>ほかのブラウザからブックマークを引き継ぐ方法について、2 つの案への投票を受け付けています。<a href="#opinions">ご意見の募集</a></p>
+      </li>
+      <li>
+        <time datetime="2026-12-07">2026-12-07</time>
+        <span class="pill">対応状況</span>
+        <p><a href="#requests">ご要望への対応状況</a>と<a href="#bug-status">不具合のご報告への対応状況</a>を載せています（時点は各見出しのとおりです）。対応済みのご要望と修正済みの不具合は、<a href="resolved.html">別のページ</a>に、バージョンごとの表でまとめました。</p>
       </li>
       <li>
         <time datetime="2026-12-05">2026-12-05</time>
-        <span class="pill">対応状況</span>
-        <p><a href="#requests">ご要望への対応状況</a>と<a href="#bug-status">不具合のご報告への対応状況</a>を載せています（時点は各見出しのとおりです）。</p>
+        <span class="pill">1.19</span>
+        <p>アドレスバーを下に表示する設定や、タブ一覧の見せ方の設定、右端をタップしてその位置へ飛ぶ操作などを加えました。サイトのダーク表示の色調は、もともと暗いサイトにも掛けられるようになりました。設定の画面も短くまとめ、Pro の「バックグラウンドで再生」で動画が止まる不具合などを直しました。<a href="#updates">最新のアップデート</a></p>
       </li>
     </ul>
   </div>
@@ -1004,39 +1024,40 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">What's new</p>
 <h2 id="updates">最新のアップデート（バージョン 1.19、<span class="nw" data-w>2026-12-05</span>）</h2>
+<p class="req-legend"><span class="req-mark">★</span> が付いている項目は、ご要望にお応えしたものです（<a href="resolved.html#requests-done">対応済みのご要望の一覧</a>）。</p>
 </div>
 <div class="upd-grid" data-w>
 <div class="card upd" data-w>
 <p><strong>アドレスバー</strong></p>
-<ul>
-  <li>ご要望にお応えして、アドレスバーを下に表示できるようにしました（設定の「表示」の「アドレスバーを下に表示」。はじめはオフ）</li>
+<ul role="list">
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>アドレスバーを下に表示できるようにしました（設定の「表示」の「アドレスバーを下に表示」。はじめはオフ）</li>
 </ul>
 </div>
 <div class="card upd" data-w>
 <p><strong>タブ一覧と全画面</strong></p>
-<ul>
-  <li>ご要望にお応えして、タブ一覧の色の線を消せるようにしました</li>
-  <li>ご要望にお応えして、下へスクロールしたときに、タブ一覧も隠せるようにしました</li>
-  <li>ご要望にお応えして、タブが並びきらないときは、「+」を右端に固定するようにしました</li>
-  <li>ご要望にお応えして、全画面で下端をタップしたときに、タブ一覧も表示できるようにしました</li>
-  <li>ご要望にお応えして、タブを切り替えるときに、ページが出るまでサムネイルを表示できるようにしました（設定の「操作」の「タブを切り替えるときの表示」）</li>
+<ul role="list">
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>タブ一覧の色の線を消せるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>下へスクロールしたときに、タブ一覧も隠せるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>タブが並びきらないときは、「+」を右端に固定するようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>全画面で下端をタップしたときに、タブ一覧も表示できるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>タブを切り替えるときに、ページが出るまでサムネイルを表示できるようにしました（設定の「操作」の「タブを切り替えるときの表示」）</li>
 </ul>
 </div>
 <div class="card upd" data-w>
 <p><strong>操作</strong></p>
-<ul>
-  <li>ご要望にお応えして、右端のどこをタップしても、その位置へ飛べるようにしました（「右端のどこでもスクロール」と「触った位置へ飛ぶ」をオン）</li>
-  <li>ご要望にお応えして、検索の候補を長押しすると、検索せずに入力欄へ入れられるようにしました</li>
-  <li>ご要望にお応えして、ロックしたタブで別のページを開くときに、新しいタブで開けるようにしました（設定の「操作」の「ロックしたタブで別のページを開くとき」）</li>
-  <li>ご要望にお応えして、ダークのテーマや、暗くして表示するページでは、ジェスチャーの印を暗い色にしました</li>
+<ul role="list">
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>右端のどこをタップしても、その位置へ飛べるようにしました（「右端のどこでもスクロール」と「触った位置へ飛ぶ」をオン）</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>検索の候補を長押しすると、検索せずに入力欄へ入れられるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>ロックしたタブで別のページを開くときに、新しいタブで開けるようにしました（設定の「操作」の「ロックしたタブで別のページを開くとき」）</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>ダークのテーマや、暗くして表示するページでは、ジェスチャーの印を暗い色にしました</li>
 </ul>
 </div>
 <div class="card upd" data-w>
 <p><strong>サイトのダーク表示</strong></p>
-<ul>
-  <li>ご要望にお応えして、ダーク表示の色調を、もともと暗いサイトにも掛けられるようにしました</li>
-  <li>ご要望にお応えして、「画像にも掛ける」をオフにすると、画像の色味を元に近づけられるようにしました</li>
-  <li>ご要望にお応えして、明るいページの中にある暗い部品のうち、背景の画像で暗くしている欄なども、暗いまま表示するようにしました</li>
+<ul role="list">
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>ダーク表示の色調を、もともと暗いサイトにも掛けられるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>「画像にも掛ける」をオフにすると、画像の色味を元に近づけられるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>明るいページの中にある暗い部品のうち、背景の画像で暗くしている欄なども、暗いまま表示するようにしました</li>
 </ul>
 </div>
 <div class="card upd" data-w>
@@ -1358,42 +1379,13 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Requests</p>
 <h2 id="requests">ご要望への対応状況（<span class="nw" data-w>2026-12-07</span> 時点）</h2>
-<p>要望・不具合のフォームなどでいただいた、機能のご要望と、いまの状況です（お名前などは載せていません）。「対応予定」は、次のアップデートに入る予定のもの、「検討中」は、時期が決まっていないものです。ご要望は、<a href="#support">サポート・お問い合わせ</a>からお送りください。</p>
+<p>要望・不具合のフォームなどでいただいた、機能のご要望と、いまの状況です（お名前などは載せていません）。「対応予定」は、次のアップデートに入る予定のもの、「検討中」は、時期が決まっていないものです。ブックマークの引き継ぎについては、<a href="#opinions">ご意見を募集しています</a>。ご要望は、<a href="#support">サポート・お問い合わせ</a>からお送りください。</p>
 </div>
 <div class="status-grid" data-w>
 <div class="card status st-done" data-w>
 <p><strong>対応済み</strong></p>
-<ul>
-  <li>新しいタブで開くページを、いつものサイトか好きなサイトから選べる。急上昇ワードを隠せる（バージョン 1.15）</li>
-  <li>全画面モード（バージョン 1.15）</li>
-  <li>サイトのダーク表示（バージョン 1.15）</li>
-  <li>ブックマークといつものサイトを、iCloud で同期（Pro。バージョン 1.15）</li>
-  <li>ジェスチャーの感度の調整、形ごとの動作の割り当て、閉じたタブを戻す、円で更新、円を 2 回描いて全タブを更新、操作の印の表示（バージョン 1.16）</li>
-  <li>タブの高さと幅を、小・標準・大から選べる（バージョン 1.16）</li>
-  <li>ブックマークの「すべて開く」（バージョン 1.16）</li>
-  <li>ブックマークの画面を、下へスワイプして閉じられる（フォルダの中では、1 つ上の階層へ戻ります。バージョン 1.16）</li>
-  <li>ページ全体の翻訳（バージョン 1.16）</li>
-  <li>「Safari で開く」を、Safari を指定して開く動きに変更（バージョン 1.16）</li>
-  <li>ジェスチャーの動作に「新しいタブを開く」「すべてのタブを閉じる」を追加。↓→↓→ の形も追加。↓← の初めの設定を「新しいタブを開く」に変更（バージョン 1.17。1.16 から更新した方は「更新」のままのことがあり、設定の「操作」の「ジェスチャーの割り当て」で変えられます）</li>
-  <li>ジェスチャーが決まったときの振動（設定でオフにできます。バージョン 1.17）</li>
-  <li>右端のどこをなぞってもスクロールできる（設定でオン。バージョン 1.17）</li>
-  <li>ブックマークの「すべて開く」のあとに、ブックマークの画面を閉じる（バージョン 1.17）</li>
-  <li>新着記事（設定でオンにすると、いつものサイトの画面を横へスクロールして、登録したサイトの新着記事を見られます。よく見るサイトの自動追加と、Pro の iCloud 同期にも対応。バージョン 1.17）</li>
-  <li>アプリのアイコンを、6 つから選べる（バージョン 1.18）</li>
-  <li>拡大を止めているページでも、ピンチでページを拡大・縮小できる（バージョン 1.18）</li>
-  <li>ダーク表示の色調の調整（セピア・コントラスト・明るさ・グレースケール。全サイト共通の既定と、サイトごとの値。バージョン 1.18）</li>
-  <li>iPad で、下のボタンをアドレスバーに統合して 1 行にする（横幅の広い画面のとき。設定でオン。バージョン 1.18）</li>
-  <li>アドレスバーを下に表示できる（設定でオン。バージョン 1.19）</li>
-  <li>タブ一覧の色の線を消せる。下へスクロールしたときに、タブ一覧も隠せる（どちらも設定でオン。バージョン 1.19）</li>
-  <li>タブが並びきらないとき、「＋」を右端に固定（バージョン 1.19）</li>
-  <li>全画面で下端をタップしたとき、タブ一覧も表示できる。タブを切り替えるとき、ページが出るまでサムネイルを表示できる（どちらも設定でオン。バージョン 1.19）</li>
-  <li>右端をタップした位置へ飛べる（「右端のどこでもスクロール」と「触った位置へ飛ぶ」をオン。バージョン 1.19）</li>
-  <li>検索の候補を長押しして、検索せずに入力欄へ入れられる（バージョン 1.19）</li>
-  <li>ロックしたタブで別のページを開くとき、新しいタブで開ける（設定でオン。バージョン 1.19）</li>
-  <li>ダークのテーマや、暗くして表示するページでは、ジェスチャーの印を暗い色にする（バージョン 1.19）</li>
-  <li>ダーク表示の色調を、もともと暗いサイトにも掛けられる。「画像にも掛ける」をオフにすると、画像の色味を元に近づけられる（バージョン 1.19）</li>
-  <li>明るいページの中の暗い部品のうち、背景の画像で暗くしている欄なども、暗いまま表示する（バージョン 1.19）</li>
-</ul>
+<p>対応済みのご要望は、バージョンごとの表にまとめています。</p>
+<p><a class="more-link" href="resolved.html#requests-done">対応済みのご要望の一覧を見る</a></p>
 </div>
 <div class="card status st-hold" data-w>
 <p><strong>検討中</strong></p>
@@ -1403,6 +1395,19 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
   <li>Android 版（いまは iPhone / iPad 向けです。ご要望が数多く寄せられたときや、Sleipnir の Android 版が終了したり、仕様が大きく変わったときに、対応を検討します）</li>
   <li>ダーク表示の色調を、画像や動画に掛けないようにする（バージョン 1.19 では、画像の色味を元に近づけるところまでで、動画には掛かります）</li>
 </ul>
+</div>
+<div class="card status st-no" data-w>
+<p><strong>対応しないもの</strong></p>
+<ul>
+  <li>タブの高さと幅の、ピクセルでの指定（小・標準・大の 3 段階で対応しています）</li>
+  <li>ジェスチャーに必要な動きの大きさの、ピクセルでの指定（「ジェスチャーの感度」の低・標準・高の 3 段階で対応しています）</li>
+</ul>
+</div>
+<div class="status-lead" data-w>
+<h3 id="opinions">ブックマークの引き継ぎについて、ご意見を募集しています</h3>
+<p>「検討中」の、ほかのブラウザのブックマークの引き継ぎについて、2 つの案を考えています。作る前に、ほしい方がどれくらいいらっしゃるかを知りたいので、投票をお願いします。作るかどうかは、投票の結果で決めます。</p>
+<p>投票では、案 1 と案 2 のそれぞれについて、ほしいかどうかをお答えいただきます（対象でない案には、「対象ではない」を選べます）。案の内容は、下の 2 枚のカードをご覧ください。</p>
+<p><strong>投票は、こちらからお願いします</strong> → <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8R27NEzfPfKwJw-x9LBTOaR1JRMMoEK__tjjIaKjjr4XiWg/viewform" rel="noopener">投票フォーム（匿名）</a></p>
 </div>
 <div class="card status st-hold" data-w>
 <p><strong>ご意見を募集しています（案 1）</strong></p>
@@ -1426,7 +1431,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 </ul>
 <p>作るかどうかは、投票の結果で決めます。作る場合も、アプリへの大きな追加になるため、すぐにはお届けできません。Pro の機能にするかは、作るときに決めます。</p>
 <p>投票のフォームでは、もう 1 つの案（案 2）についても、お聞きしています。</p>
-<p><strong>投票は、こちらからお願いします</strong> → <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8R27NEzfPfKwJw-x9LBTOaR1JRMMoEK__tjjIaKjjr4XiWg/viewform" rel="noopener">投票フォーム（匿名）</a>（X の投稿でも、投稿から 7 日間、投票を受け付けます）</p>
+<p><strong>投票は、こちらからお願いします</strong> → <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8R27NEzfPfKwJw-x9LBTOaR1JRMMoEK__tjjIaKjjr4XiWg/viewform" rel="noopener">投票フォーム（匿名）</a></p>
 </div>
 <div class="card status st-hold" data-w>
 <p><strong>ご意見を募集しています（案 2）</strong></p>
@@ -1444,14 +1449,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 </ul>
 <p>作るかどうかは、投票の結果で決めます。ここでの「作る」は、確かめる・必要なら取り込みを直す・手順をご案内する、までを指します。</p>
 <p>投票のフォームでは、もう 1 つの案（案 1）についても、お聞きしています。</p>
-<p><strong>投票は、こちらからお願いします</strong> → <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8R27NEzfPfKwJw-x9LBTOaR1JRMMoEK__tjjIaKjjr4XiWg/viewform" rel="noopener">投票フォーム（匿名）</a>（X の投稿でも、投稿から 7 日間、投票を受け付けます）</p>
-</div>
-<div class="card status st-no" data-w>
-<p><strong>対応しないもの</strong></p>
-<ul>
-  <li>タブの高さと幅の、ピクセルでの指定（小・標準・大の 3 段階で対応しています）</li>
-  <li>ジェスチャーに必要な動きの大きさの、ピクセルでの指定（「ジェスチャーの感度」の低・標準・高の 3 段階で対応しています）</li>
-</ul>
+<p><strong>投票は、こちらからお願いします</strong> → <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8R27NEzfPfKwJw-x9LBTOaR1JRMMoEK__tjjIaKjjr4XiWg/viewform" rel="noopener">投票フォーム（匿名）</a></p>
 </div>
 </div>
 <!-- /verbatim:requests -->
@@ -1464,36 +1462,14 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <!-- verbatim:bug-status -->
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Bug reports</p>
-<h2 id="bug-status">不具合のご報告への対応状況（<span class="nw" data-w>2026-12-05</span> 時点）</h2>
+<h2 id="bug-status">不具合のご報告への対応状況（<span class="nw" data-w>2026-12-07</span> 時点）</h2>
 <p>要望・不具合のフォームなどでいただいた、不具合のご報告と、いまの状況です（お名前などは載せていません）。新しい症状や、起きる条件が分かったときは、<a href="#support">サポート・お問い合わせ</a>からお送りください。診断ログを添えていただけると助かります（<a href="#bug-report">不具合を報告するときは、何を伝えればよいですか？</a>）。</p>
 </div>
 <div class="status-grid" data-w>
 <div class="card status st-done" data-w>
-<p><strong>修正済み（バージョン 1.19）</strong></p>
-<ul>
-  <li>Pro の「バックグラウンドで再生」がオンのとき、動画を再生し直したときや、消音の動画の音を出したときに、すぐに止まることがある（ピクチャ・イン・ピクチャでも起こる）</li>
-  <li>iPad で「広い画面でバーを 1 行にする」がオンのとき、アドレスバーを押しても入力できない</li>
-  <li>裏でタブを続けて開くと、タブ一覧が行き来する。別のタブを閉じると、表示中のタブの位置までタブ一覧が動く</li>
-  <li>サイトのダーク表示で、一部のサイトで、ページのメニューを開くと一瞬白く光ることがある</li>
-  <li>サイトのダーク表示で、長押しするとリンクや画像が白く浮き上がる</li>
-</ul>
-<p>手元の確認は iOS 27 の端末で行いました。直っていない場合は、お知らせください。</p>
-</div>
-<div class="card status st-done" data-w>
-<p><strong>修正済み（バージョン 1.18）</strong></p>
-<ul>
-  <li>タブ一覧のサムネイルに、ダーク表示が適用されないことがある</li>
-  <li>「すべてのサイトを暗くする」が、ページによって、一部に適用されない</li>
-</ul>
-</div>
-<div class="card status st-done" data-w>
-<p><strong>修正済み（バージョン 1.17）</strong></p>
-<ul>
-  <li>ダウンロードになるリンクを開いたタブが、閉じられなくなる。見るたびにダウンロードが始まる</li>
-  <li>pixiv など、画像を保存できないサイトがある</li>
-  <li>サイトのダーク表示で、読み込み中や更新の直後に、白い画面が出る。エラーのページや、http の注意のページが、ダークにならない</li>
-  <li>「タブを閉じる」のジェスチャー（下から右）で、横を長く引くと、閉じずに隣のタブへ切り替わる</li>
-</ul>
+<p><strong>修正済み</strong></p>
+<p>修正済みの不具合は、バージョンごとの表にまとめています。</p>
+<p><a class="more-link" href="resolved.html#bugs-fixed">修正済みの不具合の一覧を見る</a></p>
 </div>
 <div class="card status st-hold" data-w>
 <p><strong>調査中</strong></p>

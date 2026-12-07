@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>対応済みのご要望・修正済みの不具合 | Bifrost</title>
+<meta name="description" content="Bifrost で、いただいたご要望に対応した機能と、修正した不具合の一覧です。バージョンごとの表にまとめています。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c111b" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://yuki0389.github.io/bifrost-app/resolved.html">
+<link rel="icon" type="image/png" href="assets/img/icon.png">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<meta property="og:title" content="対応済みのご要望・修正済みの不具合 | Bifrost">
+<meta property="og:locale" content="ja">
+<meta property="og:description" content="Bifrost で、いただいたご要望に対応した機能と、修正した不具合の一覧です。バージョンごとの表にまとめています。">
+<meta property="og:url" content="https://yuki0389.github.io/bifrost-app/resolved.html">
+<meta property="og:site_name" content="Bifrost">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta property="twitter:title" content="対応済みのご要望・修正済みの不具合 | Bifrost">
+<style>
+/* ===== 色（明るい / 暗い）===== */
+:root {
+  --bg: #ffffff;
+  --bg-2: #f4f6fa;
+  --panel: #e9eef6;
+  --card: #ffffff;
+  --text: #111827;
+  --text-2: #4b5563;
+  --line: #dde3ec;
+  --brand: #1f5fd6;
+  --link: #1a56c4;
+  --btn: #1f5fd6;
+  --num: #b8430a;
+  --pro-tint: #eef4ff;
+  --pro-ink: #1a4fb5;
+  --focus: #1f5fd6;
+  --bezel: #0d0f14;
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 14px 32px rgba(16, 24, 40, 0.08);
+  --phone-shadow: 0 24px 48px rgba(16, 24, 40, 0.2);
+  --rainbow: linear-gradient(90deg, #f87171, #fb923c, #facc15, #4ade80, #60a5fa, #a78bfa);
+  --st-done: #177a43; --st-done-bg: #e7f5ec;
+  --st-next: #1f5fd6; --st-next-bg: #e8f0fe;
+  --st-hold: #8a5300; --st-hold-bg: #fdf3e1;
+  --st-no: #4b5563; --st-no-bg: #eef0f3;
+  --font: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "BIZ UDPGothic", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c111b;
+    --bg-2: #111827;
+    --panel: #18223a;
+    --card: #131c2c;
+    --text: #e7ecf4;
+    --text-2: #a7b2c3;
+    --line: #26324a;
+    --brand: #7fb0ff;
+    --link: #8cb8ff;
+    --btn: #2a66db;
+    --num: #ff9d62;
+    --pro-tint: #17284a;
+    --pro-ink: #a8c8ff;
+    --focus: #8cb8ff;
+    --bezel: #000000;
+    --header-bg: rgba(12, 17, 27, 0.88);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.25);
+    --phone-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+    --st-done: #7ee2a8; --st-done-bg: #10291c;
+    --st-next: #9cc2ff; --st-next-bg: #14254a;
+    --st-hold: #ffd08a; --st-hold-bg: #33260f;
+    --st-no: #b8c0cc; --st-no-bg: #222a38;
+  }
+}
+
+/* ===== 土台 ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--link); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+[id] { scroll-margin-top: 76px; }
+h1, h2, h3, h4 { word-break: auto-phrase; }
+code { font-size: 0.9em; padding: 0.1em 0.35em; border-radius: 6px; background: var(--bg-2); border: 1px solid var(--line); }
+.nw { white-space: nowrap; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+@media (min-width: 768px) { .wrap { padding: 0 32px; } }
+.skip { position: absolute; left: 8px; top: -80px; z-index: 100; padding: 10px 16px; border-radius: 10px; background: var(--btn); color: #fff; font-weight: 700; }
+.skip:focus { top: 8px; }
+
+/* ===== 上のナビ（固定）===== */
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--header-bg); border-bottom: 1px solid var(--line); -webkit-backdrop-filter: saturate(1.6) blur(14px); backdrop-filter: saturate(1.6) blur(14px); }
+.site-header::before { content: ""; display: block; height: 3px; background: var(--rainbow); }
+.hdr-in { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 4px; height: 56px; padding-left: 12px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; flex: none; min-height: 44px; min-width: 44px; padding: 0 4px; color: var(--text); font-weight: 800; font-size: 17px; text-decoration: none; }
+.brand img { width: 30px; height: 30px; border-radius: 8px; display: block; }
+.brand span { display: none; }
+.hdr-nav { flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); }
+.hdr-nav::-webkit-scrollbar { display: none; }
+.hdr-nav ul { display: flex; margin: 0; padding: 0 28px 0 0; list-style: none; white-space: nowrap; }
+.hdr-nav a { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 10px; border-radius: 10px; color: var(--text-2); font-size: 14px; font-weight: 700; text-decoration: none; }
+.hdr-nav a:hover { color: var(--text); background: var(--bg-2); }
+@media (min-width: 1000px) {
+  .hdr-in { padding: 0 24px; }
+  .brand span { display: inline; }
+  .hdr-nav { -webkit-mask-image: none; mask-image: none; overflow: visible; }
+  .hdr-nav ul { justify-content: flex-end; padding: 0; }
+}
+
+/* ===== 見出し・節 ===== */
+.eyebrow { margin: 0 0 10px; color: var(--brand); font-size: 12px; font-weight: 800; letter-spacing: 0.16em; line-height: 1.4; text-transform: uppercase; }
+.sec { padding: 64px 0; }
+.sec-alt { background: var(--bg-2); }
+@media (min-width: 900px) { .sec { padding: 96px 0; } }
+.sec-head { max-width: 780px; margin-bottom: 28px; }
+.sec-head h2, .sec-title {
+  margin: 0 0 14px;
+  font-size: clamp(26px, 6.6vw, 40px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-feature-settings: "palt";
+}
+.sec-head > p:not(.eyebrow) { margin: 0 0 10px; color: var(--text-2); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; }
+
+/* ===== ヒーロー ===== */
+.hero { padding: 28px 0 56px; overflow: hidden; }
+.hero-grid { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); grid-template-areas: "app" "title" "lead" "cta" "note" "device" "points"; }
+.hero-app { grid-area: app; display: flex; align-items: center; gap: 12px; margin: 0; font-size: 20px; font-weight: 800; letter-spacing: 0.01em; }
+.hero-app img { width: 56px; height: 56px; border-radius: 14px; display: block; box-shadow: 0 0 0 1px var(--line); }
+.hero h1 { grid-area: title; margin: 6px 0 0; font-size: clamp(30px, 8.1vw, 58px); font-weight: 800; line-height: 1.22; letter-spacing: -0.02em; font-feature-settings: "palt"; }
+.hero-lead { grid-area: lead; margin: 0; color: var(--text-2); font-size: 17px; }
+.hero-cta { grid-area: cta; margin: 6px 0 0; }
+.hero-note { grid-area: note; margin: 0; color: var(--text-2); font-size: 14px; }
+.hero-points { grid-area: points; list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; }
+.hero-points li { padding: 2px 0 2px 14px; border-left: 3px solid var(--brand); line-height: 1.6; }
+.hero-points b { display: block; font-size: 16px; }
+.hero-points span { color: var(--text-2); font-size: 14px; }
+.hero-device { grid-area: device; margin: 12px 0 0; }
+.btn-store { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 14px; background: var(--btn); color: #ffffff; font-size: 16px; font-weight: 800; text-decoration: none; box-shadow: 0 8px 20px rgba(31, 95, 214, 0.28); }
+.btn-store:hover { filter: brightness(1.07); text-decoration: none; }
+@media (min-width: 900px) {
+  .hero { padding: 64px 0 96px; }
+  .hero-grid { column-gap: 56px; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); grid-template-rows: 1fr repeat(6, auto) 1fr; grid-template-areas: ". device" "app device" "title device" "lead device" "points device" "cta device" "note device" ". device"; }
+  .hero-device { margin: 0; }
+  .hero h1 { font-size: clamp(34px, 4.3vw, 50px); }
+  .hero-points { margin: 10px 0 6px; }
+}
+
+/* ===== 画面写真の枠 ===== */
+.panel { position: relative; display: flex; justify-content: center; align-items: flex-start; gap: 16px; padding: 32px 16px 20px; border-radius: 28px; background: var(--panel); }
+.shot { margin: 0; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.shot figcaption { max-width: 300px; margin-top: 12px; color: var(--text-2); font-size: 13px; line-height: 1.6; text-align: center; }
+.phone { position: relative; width: min(220px, 58vw); padding: 9px; border-radius: 40px; background: var(--bezel); box-shadow: var(--phone-shadow); }
+.phone img { display: block; width: 100%; height: auto; border-radius: 31px; }
+.panel-wrap { gap: 12px; }
+.panel-wrap .shot { flex: 1 1 0; }
+.panel-wrap .tablet { width: 100%; max-width: 400px; padding: 6px; border-radius: 16px; }
+.panel-wrap .tablet img { border-radius: 10px; }
+@media (min-width: 900px) { .panel-wrap { gap: 32px; } .panel-wrap .tablet { padding: 10px; border-radius: 26px; } .panel-wrap .tablet img { border-radius: 16px; } }
+.panel-duo .phone { width: min(196px, 39vw); padding: 7px; border-radius: 32px; }
+.panel-duo .phone img { border-radius: 25px; }
+.tablet { position: relative; width: min(360px, 80vw); padding: 10px; border-radius: 26px; background: var(--bezel); box-shadow: var(--phone-shadow); }
+.tablet img { display: block; width: 100%; height: auto; border-radius: 16px; }
+@media (prefers-color-scheme: dark) { .phone, .tablet { box-shadow: 0 0 0 1px #2b3650, var(--phone-shadow); } }
+@media (min-width: 900px) { .panel { padding: 44px 28px 24px; } .phone { width: 260px; } .panel-duo .phone { width: 210px; } }
+
+/* 吹き出し */
+.callout { position: absolute; z-index: 2; display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px; background: var(--card); color: var(--text); font-size: 12.5px; font-weight: 800; line-height: 1.3; white-space: nowrap; box-shadow: 0 6px 18px rgba(16, 24, 40, 0.18); }
+.callout::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--num); flex: none; }
+.callout.c1 { top: 11%; right: -24%; }
+.callout.c2 { top: 45%; left: -27%; }
+.callout.c3 { top: 66%; right: -22%; }
+@media (max-width: 359px) { .callout { display: none; } }
+
+/* ===== お知らせ ===== */
+.news { padding: 44px 0; background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.news h2 { margin: 0; font-size: 24px; font-weight: 800; }
+.news-list { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.news-list li { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 6px 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.news-list time { color: var(--text-2); font-size: 14px; font-variant-numeric: tabular-nums; }
+.news-list p { grid-column: 1 / -1; margin: 0; }
+.pill { justify-self: start; display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border: 1.5px solid var(--brand); border-radius: 999px; color: var(--brand); font-size: 12px; font-weight: 800; line-height: 1; white-space: nowrap; }
+@media (min-width: 768px) {
+  .news-list li { grid-template-columns: 112px 92px 1fr; align-items: baseline; }
+  .news-list p { grid-column: auto; }
+}
+
+/* ===== 主な機能 =====
+   ブロック（画面写真つき）もカード（写真なし）も同じ <article class="feat">。
+   カード = class に feat--card。ブロックにするときは feat--card を外して .feat-media を足す。
+   番号（01 —）は counter で自動（カードは数えない）。 */
+.feats { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 16px; align-items: start; counter-reset: feat; }
+@media (min-width: 640px) { .feats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .feats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.feat { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 48px 0; border-top: 1px solid var(--line); counter-increment: feat; }
+.feats > .feat:first-child { border-top: 0; padding-top: 12px; }
+.feat-head { margin: 0; }
+.feat-name { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; color: var(--num); font-size: 13px; font-weight: 800; letter-spacing: 0.06em; line-height: 1.4; }
+.feat-no::before { content: counter(feat, decimal-leading-zero) " —"; }
+.feat-name .pill { border-color: var(--num); color: var(--num); height: 22px; font-size: 11.5px; letter-spacing: 0; }
+.catch { display: block; font-size: clamp(24px, 6.3vw, 34px); font-weight: 800; line-height: 1.38; letter-spacing: -0.01em; font-feature-settings: "palt"; }
+.feat-body > p { margin: 16px 0 0; color: var(--text-2); }
+.checks { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+.checks li { position: relative; padding-left: 30px; line-height: 1.65; }
+.checks li::before { content: ""; position: absolute; left: 3px; top: 0.4em; width: 14px; height: 7px; border-left: 2.5px solid var(--brand); border-bottom: 2.5px solid var(--brand); transform: rotate(-45deg); }
+@media (min-width: 900px) {
+  .feat { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; padding: 80px 0; }
+  .feat:not(.feat--wide):nth-child(even of .feat:not(.feat--card)) .feat-media { order: -1; }
+  .feat--wide { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .feat--wide .feat-body { max-width: 780px; }
+}
+/* カード（画面写真なし） */
+.feats-divider { grid-column: 1 / -1; padding: 56px 0 20px; border-top: 1px solid var(--line); }
+.feats-divider-title { margin: 0; font-size: clamp(24px, 6.3vw, 34px); font-weight: 800; line-height: 1.35; font-feature-settings: "palt"; }
+.feat.feat--card { grid-column: auto; display: block; margin: 0 0 16px; padding: 20px 20px 6px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); counter-increment: none; }
+.feat--card .feat-no { display: none; }
+.feat--card .feat-name { margin: 0 0 6px; color: var(--text); font-size: 18px; letter-spacing: 0; }
+.feat--card .feat-name::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--brand); flex: none; }
+.feat--card .feat-body > p { margin: 0; font-size: 15px; line-height: 1.75; }
+.feat--card details.more { margin-top: 12px; }
+
+/* 詳しく見る */
+details.more { margin-top: 18px; border-top: 1px solid var(--line); }
+details.more > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 2px; color: var(--link); font-size: 15px; font-weight: 700; cursor: pointer; list-style: none; }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.2s; }
+details.more[open] > summary::after { transform: translateY(1px) rotate(225deg); }
+details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; background: var(--bg-2); color: var(--text); font-size: 15px; line-height: 1.85; }
+
+/* ジェスチャーの早見表（文字だけ） */
+.gesture-card { margin-top: 20px; padding: 16px 18px 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
+.gesture-card > p { margin: 0; }
+.gesture-card .gc-title { font-size: 13px; font-weight: 800; color: var(--text-2); letter-spacing: 0.04em; }
+.gesture-card dl { margin: 8px 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); }
+.gesture-card dt, .gesture-card dd { margin: 0; padding: 8px 0; border-top: 1px solid var(--line); line-height: 1.5; }
+.gesture-card dt { padding-right: 14px; color: var(--brand); font-size: 18px; font-weight: 800; letter-spacing: 0.04em; white-space: nowrap; }
+.gesture-card dd { align-self: center; font-weight: 700; }
+.gesture-card .gc-note { margin-top: 10px; color: var(--text-2); font-size: 13px; line-height: 1.65; }
+@media (min-width: 600px) and (max-width: 899px) {
+  .gesture-card dl { grid-template-columns: auto minmax(0, 1fr) auto minmax(0, 1fr); }
+  .gesture-card dd:nth-of-type(odd) { padding-right: 12px; }
+}
+
+/* ===== 長い節（本文はそのまま・見た目だけ）===== */
+.tip-grid { columns: 1; column-gap: 20px; }
+@media (min-width: 900px) { .tip-grid { columns: 2; } }
+.tip { display: inline-block; width: 100%; margin: 0 0 20px; break-inside: avoid; -webkit-column-break-inside: avoid; }
+.tip h3, .card h3 { margin: 4px 0 6px; font-size: 18px; font-weight: 800; line-height: 1.45; }
+.tip ul, .card ul { margin: 0; padding-left: 1.2em; }
+.tip li, .card li { margin: 8px 0; line-height: 1.75; }
+.card > p { margin: 8px 0; }
+.card > p:first-child { margin-top: 2px; }
+.card > :last-child { margin-bottom: 2px; }
+
+/* Pro */
+.compare { margin: 8px 0 40px; padding: 18px 20px 6px; border-radius: 24px; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.compare h3 { margin: 0 0 10px; font-size: 20px; font-weight: 800; }
+.compare table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 15px; line-height: 1.6; }
+.compare th, .compare td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.compare th:first-child, .compare td:first-child { width: 42%; padding-left: 0; }
+.compare thead th { color: var(--text-2); font-size: 13px; font-weight: 800; }
+.compare thead th:nth-child(3) { color: var(--pro-ink); }
+.compare th:nth-child(3), .compare td:nth-child(3) { background: var(--pro-tint); }
+.compare td:nth-child(3) { color: var(--pro-ink); font-weight: 700; }
+.compare td:first-child { font-weight: 700; }
+.compare tbody tr:last-child td { border-bottom: 0; }
+.compare > p { margin: 14px 0 12px; padding: 12px 14px; border-radius: 14px; background: var(--bg-2); color: var(--text); font-size: 15px; }
+@media (max-width: 599px) {
+  .compare { padding: 16px 14px 4px; }
+  .compare table, .compare tbody, .compare td { display: block; }
+  .compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .compare tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-bottom: 10px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .compare td { border: 0; padding: 4px 12px 10px; }
+  .compare td:first-child { grid-column: 1 / -1; width: auto; padding: 10px 12px 6px; }
+  .compare td:nth-child(2)::before, .compare td:nth-child(3)::before { display: block; margin-bottom: 2px; font-size: 11.5px; font-weight: 800; letter-spacing: 0.04em; }
+  .compare td:nth-child(2)::before { content: "無料"; color: var(--text-2); }
+  .compare td:nth-child(3)::before { content: "Pro"; color: var(--pro-ink); }
+}
+.pro-sub { margin: 0 0 16px; font-size: 22px; font-weight: 800; }
+.pro-grid, .pro-extra, .upd-grid, .status-grid { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.pro-extra { margin-top: 16px; }
+@media (min-width: 900px) {
+  .pro-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pro-extra, .status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.card > p:first-child > strong:only-child { font-size: 16px; }
+
+/* 最新のアップデート */
+.upd-grid { display: block; columns: 1; column-gap: 16px; }
+@media (min-width: 900px) { .upd-grid { columns: 2; } }
+.upd { display: inline-block; width: 100%; margin: 0 0 16px; break-inside: avoid; -webkit-column-break-inside: avoid; }
+.upd > p:first-child strong { display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 999px; background: var(--pro-tint); color: var(--pro-ink); font-size: 14px; }
+.foot-note { max-width: 780px; margin-top: 8px; padding: 16px 18px; border-radius: 18px; border: 1px dashed var(--line); }
+.foot-note > p { margin: 4px 0; }
+
+/* ご要望にお応えした項目の印（★）と、見えない読み上げの文、一覧へのリンク */
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.req-mark { color: var(--num); font-weight: 800; }
+.upd li.req { position: relative; list-style: none; }
+.upd li.req > .req-mark { position: absolute; left: -1.25em; width: 1em; text-align: center; }
+.more-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; }
+.more-link::after { content: ""; flex: none; width: 7px; height: 7px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); }
+
+/* ご意見を募集しているまとまり（状況のカードの後ろ。見出しと導入を付けて、いきなり始まらないようにする） */
+.status-lead { grid-column: 1 / -1; margin: 24px 0 0; padding: 2px 0 2px 16px; border-left: 4px solid var(--st-hold); }
+.status-lead h3 { margin: 0 0 8px; font-size: 20px; font-weight: 800; line-height: 1.45; }
+.status-lead h3, .status-lead p { max-width: 780px; }
+.status-lead p { margin: 8px 0; }
+.status-lead > :last-child { margin-bottom: 0; }
+
+/* よくある質問 */
+.faq-index { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; padding: 0; list-style: none; }
+.faq-index a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font-size: 14px; font-weight: 700; text-decoration: none; }
+.faq-index a:hover { border-color: var(--brand); color: var(--brand); }
+.faq-group { max-width: 860px; margin-top: 40px; }
+.faq-group h3 { margin: 0 0 12px; padding-left: 12px; border-left: 4px solid var(--brand); font-size: 19px; font-weight: 800; line-height: 1.45; }
+.faq-group details { margin: 0 0 10px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.faq-group details[open] { box-shadow: var(--shadow); }
+.faq-group summary { display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 12px 16px; font-weight: 700; line-height: 1.6; cursor: pointer; list-style: none; }
+.faq-group summary::-webkit-details-marker { display: none; }
+.faq-group summary::after { content: ""; flex: none; margin-left: auto; width: 9px; height: 9px; border-right: 2px solid var(--text-2); border-bottom: 2px solid var(--text-2); transform: translateY(-3px) rotate(45deg); transition: transform 0.2s; }
+.faq-group details[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+.faq-group details[open] > summary { border-bottom: 1px solid var(--line); }
+.faq-group details > p, .faq-group details > ul { margin: 12px 16px; line-height: 1.85; }
+.faq-group details > ul { padding-left: 1.3em; }
+.faq-group details > ul li { margin: 6px 0; }
+.faq-group details > :last-child { margin-bottom: 16px; }
+
+/* 対応状況 */
+.status { border-top: 4px solid var(--st); }
+.status > p:first-child strong { display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 999px; background: var(--st-bg); color: var(--st); font-size: 14px; line-height: 1.6; }
+.st-done { --st: var(--st-done); --st-bg: var(--st-done-bg); }
+.st-next { --st: var(--st-next); --st-bg: var(--st-next-bg); }
+.st-hold { --st: var(--st-hold); --st-bg: var(--st-hold-bg); }
+.st-no { --st: var(--st-no); --st-bg: var(--st-no-bg); }
+.sec-status + .sec-status { padding-top: 0; }
+
+/* サポート */
+.contact > ul { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .contact > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.contact li { padding: 18px 20px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); line-height: 1.75; }
+.contact li strong { color: var(--text); }
+.support-notes { max-width: 780px; }
+.support-notes > p { margin: 10px 0; }
+
+/* Privacy Policy */
+.policy { max-width: 820px; padding: 10px 22px 14px; border: 1px solid var(--line); border-radius: 22px; background: var(--card); font-size: 15px; line-height: 1.75; }
+.policy h3 { margin: 22px 0 6px; font-size: 18px; font-weight: 800; }
+.policy ul { padding-left: 1.2em; }
+.policy li { margin: 8px 0; }
+
+/* ===== ダウンロードの帯・フッター ===== */
+.cta-band { padding: 64px 0; background: var(--panel); text-align: center; }
+.cta-band img { display: block; width: 72px; height: 72px; margin: 0 auto 18px; border-radius: 18px; box-shadow: var(--shadow); }
+.cta-title { margin: 0 0 8px; font-size: clamp(26px, 6.6vw, 38px); font-weight: 800; line-height: 1.3; font-feature-settings: "palt"; }
+.cta-band p { margin: 0 0 20px; color: var(--text-2); }
+.cta-band p.cta-title { color: var(--text); }
+.site-footer { padding: 40px 0 56px; border-top: 1px solid var(--line); background: var(--bg); color: var(--text-2); font-size: 14px; }
+.foot-brand { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; color: var(--text); font-size: 17px; font-weight: 800; }
+.foot-brand img { width: 32px; height: 32px; border-radius: 8px; display: block; }
+.foot-nav ul { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 0 4px; }
+.foot-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; color: var(--text-2); text-decoration: none; }
+.foot-nav a:hover { color: var(--text); text-decoration: underline; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* ===== 対応済み・修正済みの一覧（このページだけ）===== */
+.done-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.75; }
+.done-table th, .done-table td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.done-table thead th { color: var(--text-2); font-size: 13px; font-weight: 800; white-space: nowrap; }
+.done-table thead th:first-child { padding-left: 0; }
+.done-table tbody th { width: 5.2em; padding-left: 0; white-space: nowrap; }
+.done-table tbody:last-child > tr:last-child > *, .done-table tbody:last-child > tr:first-child > th { border-bottom: 0; }
+.done-table td.note { color: var(--text-2); font-size: 14px; }
+.table-card.card { padding-top: 6px; padding-bottom: 6px; overflow-x: auto; }
+.back-link { margin: 28px 0 0; }
+.more-link.back::before { content: ""; flex: none; width: 7px; height: 7px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); }
+.more-link.back::after { content: none; }
+@media (max-width: 599px) {
+  .table-card.card { padding-left: 12px; padding-right: 12px; }
+  .done-table th, .done-table td { padding: 10px 6px; }
+  .done-table tbody th { width: 4.4em; padding-left: 0; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header">
+  <div class="hdr-in">
+    <a class="brand" href="index.html" aria-label="Bifrost（公式ページの先頭へ）"><img src="assets/img/icon.png" width="30" height="30" alt=""><span>Bifrost</span></a>
+    <nav class="hdr-nav" aria-label="目次">
+      <ul>
+        <li><a href="index.html">公式ページ</a></li>
+        <li><a href="#requests-done">対応済みのご要望</a></li>
+        <li><a href="#bugs-fixed">修正済みの不具合</a></li>
+        <li><a href="index.html#requests">ご要望の状況</a></li>
+        <li><a href="index.html#bug-status">不具合の状況</a></li>
+        <li><a href="index.html#support">サポート</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="sec" aria-labelledby="resolved-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" aria-hidden="true">Resolved</p>
+      <h1 class="sec-title" id="resolved-title">対応済みのご要望と、修正済みの不具合</h1>
+      <p>要望・不具合のフォームなどでいただいた、機能のご要望と不具合のご報告のうち、対応や修正が済んだものを、バージョンごとの表にまとめました（お名前などは載せていません）。新しいバージョンが上です。</p>
+      <p>対応や修正がまだのもの（検討中・調査中など）は、公式ページの<a href="index.html#requests">ご要望への対応状況</a>と<a href="index.html#bug-status">不具合のご報告への対応状況</a>に載せています。ご要望や新しい症状は、<a href="index.html#support">サポート・お問い合わせ</a>からお送りください。</p>
+      <ul class="faq-index">
+        <li><a href="#requests-done">対応済みのご要望</a></li>
+        <li><a href="#bugs-fixed">修正済みの不具合</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt sec-status" aria-labelledby="requests-done">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" aria-hidden="true">Requests</p>
+      <h2 id="requests-done">対応済みのご要望（<span class="nw">2026-12-07</span> 時点）</h2>
+    </div>
+    <div class="card status st-done table-card">
+      <table class="done-table">
+        <caption class="vh">対応済みのご要望（バージョンごと）</caption>
+        <thead><tr><th scope="col">バージョン</th><th scope="col">内容</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="10"><span class="pill">1.19</span></th><td>アドレスバーを下に表示できる（設定でオン）</td></tr>
+<tr><td>タブ一覧の色の線を消せる。下へスクロールしたときに、タブ一覧も隠せる（どちらも設定でオン）</td></tr>
+<tr><td>タブが並びきらないとき、「＋」を右端に固定</td></tr>
+<tr><td>全画面で下端をタップしたとき、タブ一覧も表示できる。タブを切り替えるとき、ページが出るまでサムネイルを表示できる（どちらも設定でオン）</td></tr>
+<tr><td>右端をタップした位置へ飛べる（「右端のどこでもスクロール」と「触った位置へ飛ぶ」をオン）</td></tr>
+<tr><td>検索の候補を長押しして、検索せずに入力欄へ入れられる</td></tr>
+<tr><td>ロックしたタブで別のページを開くとき、新しいタブで開ける（設定でオン）</td></tr>
+<tr><td>ダークのテーマや、暗くして表示するページでは、ジェスチャーの印を暗い色にする</td></tr>
+<tr><td>ダーク表示の色調を、もともと暗いサイトにも掛けられる。「画像にも掛ける」をオフにすると、画像の色味を元に近づけられる</td></tr>
+<tr><td>明るいページの中の暗い部品のうち、背景の画像で暗くしている欄なども、暗いまま表示する</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="4"><span class="pill">1.18</span></th><td>アプリのアイコンを、6 つから選べる</td></tr>
+<tr><td>拡大を止めているページでも、ピンチでページを拡大・縮小できる</td></tr>
+<tr><td>ダーク表示の色調の調整（セピア・コントラスト・明るさ・グレースケール。全サイト共通の既定と、サイトごとの値）</td></tr>
+<tr><td>iPad で、下のボタンをアドレスバーに統合して 1 行にする（横幅の広い画面のとき。設定でオン）</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="5"><span class="pill">1.17</span></th><td>ジェスチャーの動作に「新しいタブを開く」「すべてのタブを閉じる」を追加。↓→↓→ の形も追加。↓← の初めの設定を「新しいタブを開く」に変更（1.16 から更新した方は「更新」のままのことがあり、設定の「操作」の「ジェスチャーの割り当て」で変えられます）</td></tr>
+<tr><td>ジェスチャーが決まったときの振動（設定でオフにできます）</td></tr>
+<tr><td>右端のどこをなぞってもスクロールできる（設定でオン）</td></tr>
+<tr><td>ブックマークの「すべて開く」のあとに、ブックマークの画面を閉じる</td></tr>
+<tr><td>新着記事（設定でオンにすると、いつものサイトの画面を横へスクロールして、登録したサイトの新着記事を見られます。よく見るサイトの自動追加と、Pro の iCloud 同期にも対応）</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="6"><span class="pill">1.16</span></th><td>ジェスチャーの感度の調整、形ごとの動作の割り当て、閉じたタブを戻す、円で更新、円を 2 回描いて全タブを更新、操作の印の表示</td></tr>
+<tr><td>タブの高さと幅を、小・標準・大から選べる</td></tr>
+<tr><td>ブックマークの「すべて開く」</td></tr>
+<tr><td>ブックマークの画面を、下へスワイプして閉じられる（フォルダの中では、1 つ上の階層へ戻ります）</td></tr>
+<tr><td>ページ全体の翻訳</td></tr>
+<tr><td>「Safari で開く」を、Safari を指定して開く動きに変更</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="4"><span class="pill">1.15</span></th><td>新しいタブで開くページを、いつものサイトか好きなサイトから選べる。急上昇ワードを隠せる</td></tr>
+<tr><td>全画面モード</td></tr>
+<tr><td>サイトのダーク表示</td></tr>
+<tr><td>ブックマークといつものサイトを、iCloud で同期（Pro）</td></tr>
+</tbody>
+      </table>
+    </div>
+    <p class="back-link"><a class="more-link back" href="index.html#requests">公式ページの「ご要望への対応状況」へ戻る</a></p>
+  </div>
+</section>
+
+<section class="sec sec-alt sec-status" aria-labelledby="bugs-fixed">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" aria-hidden="true">Bug reports</p>
+      <h2 id="bugs-fixed">修正済みの不具合（<span class="nw">2026-12-07</span> 時点）</h2>
+    </div>
+    <div class="card status st-done table-card">
+      <table class="done-table">
+        <caption class="vh">修正済みの不具合（バージョンごと）</caption>
+        <thead><tr><th scope="col">バージョン</th><th scope="col">内容</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" rowspan="6"><span class="pill">1.19</span></th><td>Pro の「バックグラウンドで再生」がオンのとき、動画を再生し直したときや、消音の動画の音を出したときに、すぐに止まることがある（ピクチャ・イン・ピクチャでも起こる）</td></tr>
+<tr><td>iPad で「広い画面でバーを 1 行にする」がオンのとき、アドレスバーを押しても入力できない</td></tr>
+<tr><td>裏でタブを続けて開くと、タブ一覧が行き来する。別のタブを閉じると、表示中のタブの位置までタブ一覧が動く</td></tr>
+<tr><td>サイトのダーク表示で、一部のサイトで、ページのメニューを開くと一瞬白く光ることがある</td></tr>
+<tr><td>サイトのダーク表示で、長押しするとリンクや画像が白く浮き上がる</td></tr>
+<tr><td class="note">手元の確認は iOS 27 の端末で行いました。直っていない場合は、お知らせください。</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="2"><span class="pill">1.18</span></th><td>タブ一覧のサムネイルに、ダーク表示が適用されないことがある</td></tr>
+<tr><td>「すべてのサイトを暗くする」が、ページによって、一部に適用されない</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" rowspan="4"><span class="pill">1.17</span></th><td>ダウンロードになるリンクを開いたタブが、閉じられなくなる。見るたびにダウンロードが始まる</td></tr>
+<tr><td>pixiv など、画像を保存できないサイトがある</td></tr>
+<tr><td>サイトのダーク表示で、読み込み中や更新の直後に、白い画面が出る。エラーのページや、http の注意のページが、ダークにならない</td></tr>
+<tr><td>「タブを閉じる」のジェスチャー（下から右）で、横を長く引くと、閉じずに隣のタブへ切り替わる</td></tr>
+</tbody>
+      </table>
+    </div>
+    <p class="back-link"><a class="more-link back" href="index.html#bug-status">公式ページの「不具合のご報告への対応状況」へ戻る</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-brand"><img src="assets/img/icon.png" width="112" height="112" alt="" loading="lazy" decoding="async">Bifrost</p>
+    <nav class="foot-nav" aria-label="目次（ページの下）">
+      <ul>
+        <li><a href="index.html#features">主な機能</a></li>
+        <li><a href="index.html#tips">便利な操作</a></li>
+        <li><a href="index.html#pro">Bifrost Pro</a></li>
+        <li><a href="index.html#updates">最新のアップデート</a></li>
+        <li><a href="index.html#faq">よくある質問</a></li>
+        <li><a href="index.html#requests">ご要望への対応状況</a></li>
+        <li><a href="index.html#bug-status">不具合のご報告への対応状況</a></li>
+        <li><a href="index.html#support">サポート・お問い合わせ</a></li>
+        <li><a href="index.html#privacy-policy">Privacy Policy</a></li>
+      </ul>
+    </nav>
+    <p><a class="btn-store" href="https://apps.apple.com/jp/app/id6772665065" rel="noopener">App Store からダウンロード</a></p>
+  </div>
+</footer>
+</body>
+</html>
