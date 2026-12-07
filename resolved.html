@@ -77,7 +77,7 @@
 /* ===== 土台 ===== */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+/* ページ内リンクは、すぐ移動する（scroll-behavior: smooth にしない。なめらかな移動は、途中で別のスクロールが入ると打ち切られ、目的の章に着かない） */
 body {
   margin: 0;
   background: var(--bg);
