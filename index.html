@@ -1320,6 +1320,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 </ul>
 <p>購入の確認と iCloud 同期、新着記事の Cookie（上の一覧）を除き、端末やアカウントを特定する情報は付けません。</p>
 <p>ページ全体の翻訳（iOS 18 以上。バージョン 1.16 以降）は、Apple の翻訳の仕組みを使って端末の中で行います。ページの内容をアプリが外部に送ることはありません。<br>初めて使う言語では、iOS が翻訳用の言語データをダウンロードします（確認の画面が出ます）。<br>Apple の文書によると、Apple は翻訳機能の利用状況や性能の統計（アプリのバンドル ID と翻訳元・翻訳先の言語を含む）を集めることがありますが、翻訳する内容は含まれません。</p>
+<p>公式ページの「ご意見を募集しています」などの投票フォームは、アプリからは開きません。公式ページのリンクから Google フォームを開き、送信を押すと、選んだ回答と、書いたときは自由記述が Google フォームに送られ、開発者が読みます。名前やメールアドレスは聞きません。Google フォームは、Google のプライバシーポリシーに従って運営されます。</p>
 </details>
 <details id="bug-report">
 <summary>Q. 不具合を報告するときは、何を伝えればよいですか？</summary>
@@ -1356,7 +1357,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <!-- verbatim:requests -->
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Requests</p>
-<h2 id="requests">ご要望への対応状況（<span class="nw" data-w>2026-12-05</span> 時点）</h2>
+<h2 id="requests">ご要望への対応状況（<span class="nw" data-w>2026-12-07</span> 時点）</h2>
 <p>要望・不具合のフォームなどでいただいた、機能のご要望と、いまの状況です（お名前などは載せていません）。「対応予定」は、次のアップデートに入る予定のもの、「検討中」は、時期が決まっていないものです。ご要望は、<a href="#support">サポート・お問い合わせ</a>からお送りください。</p>
 </div>
 <div class="status-grid" data-w>
@@ -1402,6 +1403,48 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
   <li>Android 版（いまは iPhone / iPad 向けです。ご要望が数多く寄せられたときや、Sleipnir の Android 版が終了したり、仕様が大きく変わったときに、対応を検討します）</li>
   <li>ダーク表示の色調を、画像や動画に掛けないようにする（バージョン 1.19 では、画像の色味を元に近づけるところまでで、動画には掛かります）</li>
 </ul>
+</div>
+<div class="card status st-hold" data-w>
+<p><strong>ご意見を募集しています（案 1）</strong></p>
+<p>Sleipnir Mobile ver5以降（無料版）のような、ブックマークをファイルに書き出す機能が見当たらないブラウザでは、いまの「ブックマークのインポート」が使えません。代わりに、ブックマークの画面を撮ったスクリーンショットから、題名を読み取って取り込む機能を検討しています。完全な引き継ぎにはならないため、作る前に、ほしい方がどれくらいいらっしゃるかを教えてください。</p>
+<p><strong>考えている形</strong></p>
+<ul>
+  <li>スクリーンショットから、題名を読み取って一覧にします（iPhone の中だけで処理し、インターネットには送りません）</li>
+  <li>一覧で、読み取りの誤りを直し、いらないものを外して、取り込み先のフォルダを選びます</li>
+  <li>取り込んだブックマークは、題名で検索するページを開きます（題名は、開いたときに、検索のために検索エンジンへ送られます）。正しいサイトを開いて「このページを行き先にする」を押すと、そのブックマークの行き先が決まります</li>
+</ul>
+<p><strong>できないこと</strong></p>
+<ul>
+  <li>画面に URL が出ていないため、行き先は自動では分かりません。1 件ずつ決める手間がかかります</li>
+  <li>題名が長くて省略されているものや、読み取りの誤りは、手で直す必要があります</li>
+  <li>フォルダの分け方は、画像から読み取れません（取り込むときに、取り込み先のフォルダを選びます）</li>
+</ul>
+<p><strong>あわせて追加する機能</strong></p>
+<ul>
+  <li>ブックマークを複数選んで、まとめてフォルダへ移動・削除する</li>
+  <li>ブックマークを、題名順などに並び替える</li>
+</ul>
+<p>作るかどうかは、投票の結果で決めます。作る場合も、アプリへの大きな追加になるため、すぐにはお届けできません。Pro の機能にするかは、作るときに決めます。</p>
+<p>投票のフォームでは、もう 1 つの案（案 2）についても、お聞きしています。</p>
+<p><strong>投票は、こちらからお願いします</strong> → <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8R27NEzfPfKwJw-x9LBTOaR1JRMMoEK__tjjIaKjjr4XiWg/viewform" rel="noopener">投票フォーム（匿名）</a>（X の投稿でも、投稿から 7 日間、投票を受け付けます）</p>
+</div>
+<div class="card status st-hold" data-w>
+<p><strong>ご意見を募集しています（案 2）</strong></p>
+<p>Sleipnir Mobile Black Edition をお使いの方向けの案です。ブックマークをパソコンの Sleipnir に同期して、パソコンの Sleipnir から書き出したブックマークのファイル（HTML）を、いまの「ブックマークのインポート」で取り込む形を考えています。作る前に、ほしい方がどれくらいいらっしゃるかを教えてください。</p>
+<p><strong>まだ確かめていないこと</strong></p>
+<ul>
+  <li>いまのパソコンの Sleipnir で、iPhone のブックマークの同期と、ブックマークの書き出しが使えるか</li>
+  <li>パソコンの Sleipnir が書き出すファイルを、Bifrost が正しく読めるか（日本語の題名や、フォルダの分け方が、そのまま引き継がれるか）は、実際のファイルでは確かめていません</li>
+</ul>
+<p><strong>条件</strong></p>
+<ul>
+  <li>パソコンは、Windows を想定しています</li>
+  <li>ブックマークのインポートは、いまは Pro の機能です</li>
+  <li>手順は、実際に動くことを確かめてから、ご案内します。確かめるまでは、載せません</li>
+</ul>
+<p>作るかどうかは、投票の結果で決めます。ここでの「作る」は、確かめる・必要なら取り込みを直す・手順をご案内する、までを指します。</p>
+<p>投票のフォームでは、もう 1 つの案（案 1）についても、お聞きしています。</p>
+<p><strong>投票は、こちらからお願いします</strong> → <a href="https://docs.google.com/forms/d/e/1FAIpQLSd8R27NEzfPfKwJw-x9LBTOaR1JRMMoEK__tjjIaKjjr4XiWg/viewform" rel="noopener">投票フォーム（匿名）</a>（X の投稿でも、投稿から 7 日間、投票を受け付けます）</p>
 </div>
 <div class="card status st-no" data-w>
 <p><strong>対応しないもの</strong></p>
@@ -1498,7 +1541,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Privacy</p>
 <h2 id="privacy-policy">Privacy Policy</h2>
-<p>Last updated: 2026-12-04</p>
+<p>Last updated: 2026-12-07</p>
 </div>
 <div class="policy" data-w>
 <p>Bifrost (the “App”) is a web browser developed for iOS.</p>
@@ -1508,7 +1551,7 @@ your data — including bookmarks, browsing history, downloaded files, settings,
 data is stored on your device (and in your own iOS backups, such as iCloud Backup, if you use them). </p>
 <p>If you turn on iCloud Sync (a Bifrost Pro feature, available from version 1.15), your bookmarks (including folders and their order), Speed Dial (home screen) sites and, from version 1.17, the sites you register for New Articles are also stored in your own iCloud account, in a private CloudKit database provided by Apple. That data is available only to you through your Apple Account; the developer cannot read it and does not receive it. History, tabs, settings, Speed Dial thumbnails and fetched articles are not synced. </p>
 <p>The developer receives only
-what you choose to send with the feedback form described below.</p>
+what you choose to send with the feedback form and the feature polls described below.</p>
 <h3 id="feedback-form">Feedback Form</h3>
 <p>From version 1.14, “要望・不具合を送る” (Send requests and bug reports) in Settings and in the user guide opens a Google Form in
 a Bifrost tab. The App fills in only the App version and the iOS version. Nothing is sent until you press the form’s submit
@@ -1516,6 +1559,12 @@ button. The form does not ask for your name, email address or account, and the A
 submit (the kind of feedback and your message, and, if filled in, your device model and the versions) is stored in Google Forms
 and is used only to respond to feedback and to improve the App. Please do not include personal information in your message.
 Google Forms is operated by Google under Google’s privacy policy.</p>
+<h3 id="feature-poll">Feature Polls</h3>
+<p>From time to time, the developer may ask for opinions on planned features with a Google Form linked from this website (the App does
+not open it). Opening the link loads the form from Google, and nothing is sent until you press the form’s submit button. The form does
+not ask for your name, email address or account. What you submit (the answers you choose and, if you write one, a comment) is stored
+in Google Forms and is used only to decide whether to build the feature and to improve the App. Please do not include personal
+information in your comment. Google Forms is operated by Google under Google’s privacy policy.</p>
 <h3 id="third-party-services">Third-Party Services</h3>
 <p>To provide some features, the App itself contacts the following services. Apart from the purchase check, iCloud Sync and the cookies described under New Articles below, no information that
 identifies your device or account is attached.</p>
