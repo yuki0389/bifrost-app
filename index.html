@@ -442,6 +442,11 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
     <h2 id="news-title">お知らせ</h2>
     <ul class="news-list">
       <li>
+        <time datetime="2026-12-12">2026-12-12</time>
+        <span class="pill">1.19.1</span>
+        <p>いつものサイトの下の「検索」から、アドレスバーで入力できるようにしました。設定の「ほかのサイトで検索」をオンにすると、キーボードの上から、入力した語でほかのサイトを検索できます。ブックマークの編集とエクスポート（Pro）、タブグループの画面での並べ替え、「画像を保存」の改善などを加え、不具合も直しました。<a href="#updates">最新のアップデート</a></p>
+      </li>
+      <li>
         <time datetime="2026-12-07">2026-12-07</time>
         <span class="pill">ご意見募集</span>
         <p>ほかのブラウザからブックマークを引き継ぐ方法について、2 つの案への投票を受け付けています。<a href="#opinions">ご意見の募集</a></p>
@@ -450,11 +455,6 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
         <time datetime="2026-12-07">2026-12-07</time>
         <span class="pill">対応状況</span>
         <p><a href="#requests">ご要望への対応状況</a>と<a href="#bug-status">不具合のご報告への対応状況</a>を載せています（時点は各見出しのとおりです）。対応済みのご要望と修正済みの不具合は、<a href="resolved.html">別のページ</a>に、バージョンごとの表でまとめました。</p>
-      </li>
-      <li>
-        <time datetime="2026-12-05">2026-12-05</time>
-        <span class="pill">1.19</span>
-        <p>アドレスバーを下に表示する設定や、タブ一覧の見せ方の設定、右端をタップしてその位置へ飛ぶ操作などを加えました。サイトのダーク表示の色調は、もともと暗いサイトにも掛けられるようになりました。設定の画面も短くまとめ、Pro の「バックグラウンドで再生」で動画が止まる不具合などを直しました。<a href="#updates">最新のアップデート</a></p>
       </li>
     </ul>
   </div>
@@ -650,7 +650,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
           <h3 class="feat-head"><span class="feat-name"><span class="feat-no" aria-hidden="true"></span>検索とページの操作</span></h3>
           <p>検索候補、QR コードの読み取り、ページ内検索、ピンチでの拡大・縮小、戻る・進むの長押しの一覧、リンクの長押しで裏の新しいタブに開く、など。</p>
           <details class="more"><summary>詳しく見る</summary>
-<p>アドレスバーに入力すると検索候補が出ます。候補を長押しすると、検索せずに入力欄へ入れられます（バージョン 1.19 から）。アドレスバーは、設定の「表示」の「アドレスバーを下に表示」で、画面の下にも置けます（バージョン 1.19 から）。キーボードの上には「アドレスをコピー」「ペーストして開く」と QR コードを読み取るボタンがあり、カメラや写真の中の QR コードを読んでそのまま開けます。<br><br>ページを下へスクロールすると、アドレスバーがドメインだけの細いバーになって下のボタンが隠れ、ページを広く使えます（設定で、タブ一覧も一緒に隠せます。バージョン 1.19 から）。<br>ページ内検索は、折りたたまれた部分の中も探せます。<br><br>拡大を止めているページでも、2 本指でページを拡大・縮小できます（バージョン 1.18 から）。拡大している間は、画面の真ん中から横へ動かすとページが横に動き、画面の左右の端から横へスワイプするとタブが切り替わります。<br><br>戻る・進むボタンを長押しすると、そのタブで開いたページの一覧から選べます。読み直したページは、前に見ていた位置に戻ります。<br><br>ブックマークはフォルダで整理でき、「すべて開く」で、いま見ている階層のブックマークをまとめて裏の新しいタブで開けます。閲覧履歴は、ブックマークの画面の上の「フォルダ」「履歴」の切り替えで見られます。<br>ブックマークや履歴からサイトを開くときは、今見ているページを残して新しいタブで開きます。ブックマークは長押しすると、裏の新しいタブで開きます。<br><br>リンクを長押しすると、指のそばに輪が出て、輪が閉じると今のページを離れずに裏で新しいタブに開きます。Google・Yahoo!・Bing・DuckDuckGo の検索結果では、長押しして裏で開いたリンクが、元のページの中で訪問済みの色になります。開いたタブは輪の位置からタブ一覧へ飛んで一瞬大きく表示されます。<br>新しいタブは、今のタブのすぐ右に入ります。<br><br>サイトのログインなどで開くポップアップは別の画面で開くので、X などのアカウント連携（ポップアップ方式のログイン）も使えます。<br>下の真ん中のボタンで開くメニューからは、表示中のページを他のアプリに共有したり、Safari で開き直したりできます。</p>
+<p>アドレスバーに入力すると検索候補が出ます。候補を長押しすると、検索せずに入力欄へ入れられます（バージョン 1.19 から）。アドレスバーは、設定の「表示」の「アドレスバーを下に表示」で、画面の下にも置けます（バージョン 1.19 から）。キーボードの上には「QRコードをスキャン」「アドレスをコピー」「ペーストして検索」「ひとつ上を開く」のボタンがあります。QR コードは、カメラや写真の中のものを読んで、そのまま開けます。「ひとつ上を開く」は、いまのページのひとつ上の階層を、新しいタブで開きます。<br><br>ページを下へスクロールすると、アドレスバーがドメインだけの細いバーになって下のボタンが隠れ、ページを広く使えます（設定で、タブ一覧も一緒に隠せます。バージョン 1.19 から）。<br>ページ内検索は、折りたたまれた部分の中も探せます。<br><br>拡大を止めているページでも、2 本指でページを拡大・縮小できます（バージョン 1.18 から）。拡大している間は、画面の真ん中から横へ動かすとページが横に動き、画面の左右の端から横へスワイプするとタブが切り替わります。<br><br>戻る・進むボタンを長押しすると、そのタブで開いたページの一覧から選べます。読み直したページは、前に見ていた位置に戻ります。<br><br>ブックマークはフォルダで整理でき、「すべて開く」で、いま見ている階層のブックマークをまとめて裏の新しいタブで開けます。閲覧履歴は、ブックマークの画面の上の「フォルダ」「履歴」の切り替えで見られます。<br>ブックマークや履歴からサイトを開くときは、今見ているページを残して新しいタブで開きます。ブックマークは長押しすると、裏の新しいタブで開きます。<br><br>リンクを長押しすると、指のそばに輪が出て、輪が閉じると今のページを離れずに裏で新しいタブに開きます。Google・Yahoo!・Bing・DuckDuckGo の検索結果では、長押しして裏で開いたリンクが、元のページの中で訪問済みの色になります。開いたタブは輪の位置からタブ一覧へ飛んで一瞬大きく表示されます。<br>新しいタブは、今のタブのすぐ右に入ります。<br><br>サイトのログインなどで開くポップアップは別の画面で開くので、X などのアカウント連携（ポップアップ方式のログイン）も使えます。<br>下の真ん中のボタンで開くメニューからは、表示中のページを他のアプリに共有したり、Safari で開き直したりできます。</p>
           </details>
         </div>
       </article>
@@ -834,13 +834,13 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
   <li><strong>ボタンの並び</strong>: 左から、戻る・進む・メニュー（共有の形のアイコン）・ブックマークと履歴（本の形）・タブグループの画面（重なった四角）です。</li>
   <li><strong>iPad で 1 行に</strong>: 設定の「表示」の「広い画面でバーを 1 行にする」をオンにすると（はじめはオフ。バージョン 1.18 から）、横幅の広い画面（iPad の全画面表示や Split View の広い側）で、戻る・進むがアドレスバーの左に、メニュー・ブックマークと履歴・タブグループの画面が右に並び、下の段が無くなります。<br>幅が狭いとき（Slide Over や Split View の狭い側）は、今までどおり下に並びます。<br>1 行のときに全画面を解除するには、画面の下端をタップします。</li>
   <li><strong>戻る・進むの長押し</strong>: そのタブで開いたページの一覧が出て、いくつか前のページへ一度に戻れます。</li>
-  <li><strong>ホーム</strong>: メニューの「ホーム」で、設定の「ホームページ」に登録したページ（はじめは Yahoo! JAPAN）を開きます。いつものサイトの検索窓の左にある家のアイコンも同じです。</li>
+  <li><strong>ホーム</strong>: メニューの「ホーム」で、設定の「ホームページ」に登録したページ（はじめは Yahoo! JAPAN）を開きます。いつものサイトの下の「検索」の左にある家のアイコンも同じです。</li>
   <li><strong>全画面</strong>: メニューの「全画面」で、アドレスバー・タブ一覧・下のボタン・時刻と電池が隠れて、ページが画面いっぱいになります。<br>画面のどこでも、左下から右上へ素早く斜めになぞっても入れます（設定の「操作」の「全画面」でオフにできます）。<br>解除は、右上から左下へなぞるか、画面の一番下の端をタップして出る下のボタンのメニューの「全画面を解除」から。<br>いつものサイトの上では全画面になりません。<br>全画面に入ったときや、表示中のサイトが変わったときなどに、サイトのドメインと解除のしかたを数秒表示します。設定の「表示」の「全画面で下端をタップしたとき」で、下端のタップでタブ一覧も出すようにできます（どちらもバージョン 1.19 から）。</li>
   <li><strong>ダーク表示</strong>: メニューの「ダーク表示」で、見ているサイトを暗い色にします。押すと、そのサイトが設定の「表示」の「ダークにするサイト」に登録され、「ダーク解除」で外れます。プライベートモードでは、サイトごとの切り替えは保存しません。</li>
   <li><strong>このサイトの色調</strong>: ダーク表示にしているサイトでは、メニューの「このサイトの色調」で、明るさ・コントラスト・セピア・グレースケールを調整できます（バージョン 1.18 から）。<br>「このサイトだけ別の値にする」をオンにすると、そのサイトだけの値になります。<br>オフのまま動かすと、すべてのサイト共通の値が変わります（親のドメインの値を使っているサイトでは、そのドメインの値が変わり、シートにそのことが出ます）。<br><br>すべてのサイトの値は、設定の「表示」の「ダーク表示の色調」でも選べます（「例の値を入れる（セピア +45・コントラスト −15）」「標準に戻す」もあります）。バージョン 1.19 からは、設定の「ダーク表示の色調」の「もともと暗いサイトにも掛ける」と、設定とこのシートの「画像にも掛ける」も選べます。</li>
   <li><strong>翻訳</strong>: iOS 18 以上では、メニューの「翻訳」で、表示中のページ全体を端末の言語に訳します。「原文を表示」で元に戻ります。</li>
   <li><strong>メニューのボタンの印</strong>: ダウンロード中は、青い丸に件数が付きます。終わったダウンロードをまだ見ていないときは、赤い丸が付きます。</li>
-  <li><strong>登録済みのブックマーク</strong>: 登録したページでは、メニューの星が塗られて「ブックマーク済」になります。押すと登録を外せます。</li>
+  <li><strong>登録済みのブックマーク</strong>: 登録したページでは、メニューの星が塗られて「ブックマーク編集」になります。押すと、名前・URL・フォルダを直せます（バージョン 1.19.1 から）。削除は、編集の画面の「ブックマークを削除」から行います。</li>
   <li><strong>プライベートモードのお知らせ</strong>: 切り替えた直後に出るお知らせをタップすると、何が残って何が残らないかの説明が開きます。</li>
 </ul>
 </div>
@@ -905,6 +905,11 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
       <td>Yahoo! JAPAN / Google</td>
     </tr>
     <tr>
+      <td>「ほかのサイトで検索」の Google・Google 画像検索</td>
+      <td>—</td>
+      <td>✓</td>
+    </tr>
+    <tr>
       <td>同時に保持するタブ数</td>
       <td>8</td>
       <td>15</td>
@@ -916,6 +921,11 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
     </tr>
     <tr>
       <td>ブックマークのインポート（Safari など）</td>
+      <td>—</td>
+      <td>✓</td>
+    </tr>
+    <tr>
+      <td>ブックマークのエクスポート</td>
       <td>—</td>
       <td>✓</td>
     </tr>
@@ -949,7 +959,8 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <div class="card" data-w>
 <p><strong>検索とホーム</strong></p>
 <ul>
-  <li>検索エンジンを Yahoo! JAPAN と Google から選べます（アドレスバーの検索と、いつものサイトの検索窓の両方）。</li>
+  <li>検索エンジンを Yahoo! JAPAN と Google から選べます（アドレスバーの検索。いつものサイトの下の「検索」から入力した検索も同じです）。</li>
+  <li>「ほかのサイトで検索」で、Google と Google 画像検索も使えます（ほかのサイトは、無料で使えます）。</li>
   <li>いつものサイトの上部に並ぶ見出しを、Yahoo! ニュースの主要トピックスから X のトレンドに切り替えられます。</li>
 </ul>
 </div>
@@ -963,6 +974,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <p><strong>ブックマークと履歴</strong></p>
 <ul>
   <li>Safari や Chrome、Firefox などから書き出したブックマーク（ZIP または HTML）を取り込めます。トップに並べるか、1 つのフォルダにまとめるかを選べます。<br>設定の「詳細設定」の「Safari などのブックマークを取り込む」か、ブックマークのトップの一覧の一番下にある「他のブラウザのブックマークを取り込む」から始めます。</li>
+  <li>ブックマークとフォルダを、一覧と同じ並びで、ほかのブラウザでも読める HTML ファイルに書き出せます（バージョン 1.19.1 から）。設定の「詳細設定」の「ブックマークのエクスポート」で「すべてのブックマークを書き出す」を押し、共有の画面から、「ファイル」App に保存したり、AirDrop やメールで送ったりします。閲覧履歴は含みません。</li>
   <li>閲覧履歴を検索できます。タイトルと URL に対して、空白で区切った語をすべて含むものを探します。全角と半角の違いは気にしなくて構いません。</li>
   <li>履歴を最大 2 万件まで残せます。保存期間は 3 か月 / 1 年 / 無期限から選べます。無期限でも、2 万件を超えると古いものから消えます（無料版は直近 500 件）。</li>
 </ul>
@@ -997,7 +1009,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <p>次の機能を Pro に追加する予定です。時期や内容は変わることがあります。</p>
 <ul>
   <li>「いつものサイト」の枠数の拡張</li>
-  <li>ブックマーク・履歴のエクスポート</li>
+  <li>履歴のエクスポート</li>
   <li>広告ブロックのカスタムフィルタリストの追加</li>
 </ul>
 </div>
@@ -1025,81 +1037,53 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <!-- verbatim:updates -->
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">What's new</p>
-<h2 id="updates">最新のアップデート（バージョン 1.19、<span class="nw" data-w>2026-12-05</span>）</h2>
+<h2 id="updates">最新のアップデート（バージョン 1.19.1、<span class="nw" data-w>2026-12-12</span>）</h2>
 <p class="req-legend"><span class="req-mark">★</span> が付いている項目は、ご要望にお応えしたものです（<a href="resolved.html#requests-done">対応済みのご要望の一覧</a>）。</p>
 </div>
 <div class="upd-grid" data-w>
 <div class="card upd" data-w>
-<p><strong>アドレスバー</strong></p>
-<ul role="list">
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>アドレスバーを下に表示できるようにしました（設定の「表示」の「アドレスバーを下に表示」。はじめはオフ）</li>
-</ul>
-</div>
-<div class="card upd" data-w>
-<p><strong>タブ一覧と全画面</strong></p>
-<ul role="list">
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>タブ一覧の色の線を消せるようにしました</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>下へスクロールしたときに、タブ一覧も隠せるようにしました</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>タブが並びきらないときは、「+」を右端に固定するようにしました</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>全画面で下端をタップしたときに、タブ一覧も表示できるようにしました</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>タブを切り替えるときに、ページが出るまでサムネイルを表示できるようにしました（設定の「操作」の「タブを切り替えるときの表示」）</li>
-</ul>
-</div>
-<div class="card upd" data-w>
-<p><strong>操作</strong></p>
-<ul role="list">
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>右端のどこをタップしても、その位置へ飛べるようにしました（「右端のどこでもスクロール」と「触った位置へ飛ぶ」をオン）</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>検索の候補を長押しすると、検索せずに入力欄へ入れられるようにしました</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>ロックしたタブで別のページを開くときに、新しいタブで開けるようにしました（設定の「操作」の「ロックしたタブで別のページを開くとき」）</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>ダークのテーマや、暗くして表示するページでは、ジェスチャーの印を暗い色にしました</li>
-</ul>
-</div>
-<div class="card upd" data-w>
-<p><strong>サイトのダーク表示</strong></p>
-<ul role="list">
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>ダーク表示の色調を、もともと暗いサイトにも掛けられるようにしました</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>「画像にも掛ける」をオフにすると、画像の色味を元に近づけられるようにしました</li>
-  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>明るいページの中にある暗い部品のうち、背景の画像で暗くしている欄なども、暗いまま表示するようにしました</li>
-</ul>
-</div>
-<div class="card upd" data-w>
-<p><strong>設定の画面</strong></p>
+<p><strong>検索</strong></p>
 <ul>
-  <li>設定の画面を、短くまとまったグループの表示にしました。項目のくわしい説明は ⓘ で読めます</li>
-  <li>「詳細」は「詳細設定」に名前を変え、ジェスチャーの割り当ては「操作」の中の「ジェスチャーの割り当て」に移しました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>いつものサイトの下の「検索」を押すと、アドレスバーで入力が始まるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>「ほかのサイトで検索」を追加しました（設定の「検索とホーム」。はじめはオフ）。キーボードの上のアイコンから、入力した語でそのサイトを検索できます（Google と Google 画像検索は Pro）</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>キーボードの上のボタンを、サイトと同じ大きさの形にそろえました</li>
+  <li>キーボードの上に「ひとつ上を開く」を足し、右端のチェックの印のボタンはなくなりました（キーボードは「キャンセル」で閉じます）</li>
 </ul>
 </div>
 <div class="card upd" data-w>
-<p><strong>そのほか</strong></p>
-<ul>
-  <li>全画面モードで、表示中のサイトのドメインと、解除のしかたを表示するようにしました</li>
-  <li>「要望・不具合を送る」を開くとき、新しいバージョンがあれば知らせるようにしました</li>
+<p><strong>ブックマーク</strong></p>
+<ul role="list">
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>一覧を、前に見ていたフォルダと位置のまま開くようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>追加先のフォルダを、前回のままにするようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>「ブックマーク済」を「ブックマーク編集」にし、名前・URL・フォルダを直せるようにしました（削除は編集の画面から）</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>ブックマークをエクスポートできるようにしました（Pro）</li>
 </ul>
 </div>
 <div class="card upd" data-w>
-<p><strong>不具合の修正</strong></p>
-<p>次のような問題を直しました。</p>
+<p><strong>並べ替え</strong></p>
 <ul>
-  <li>（Pro）「バックグラウンドで再生」がオンのとき、動画を再生し直したときや、消音の動画の音を出したときに、すぐに止まることがある（ピクチャ・イン・ピクチャでも起こる）</li>
-  <li>（Pro）ホーム画面のピクチャ・イン・ピクチャで一時停止しても、再生が始まり直すことがある</li>
-  <li>（Pro）バックグラウンドで最後まで再生した動画が、最初から再生し直されることがある</li>
-  <li>iPad で「広い画面でバーを 1 行にする」がオンのとき、アドレスバーを押しても入力できない</li>
-  <li>一部のページで、表示しているページと違うアドレスが、アドレスバーに出ることがある</li>
-  <li>裏でタブを続けて開くと、タブ一覧が行き来する。別のタブを閉じると、表示中のタブの位置までタブ一覧が動く</li>
-  <li>一部のサイトで、リンクや画像を長押ししても、裏のタブが開かないことがある</li>
-  <li>サイトのダーク表示で、一部のサイトで、ページのメニューを開くと一瞬白く光ることがある</li>
-  <li>サイトのダーク表示で、長押しするとリンクや画像が白く浮き上がる</li>
-  <li>サイトのダーク表示で、ページを表示した直後に、暗い部分が一瞬明るくなることがある</li>
-  <li>サイトのダーク表示で、一部の画像や動画がネガのように見える</li>
-  <li>アップデートのあと、広告ブロックの一部の直しがすぐに効かないことがある</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>タブグループの画面で、長押ししたまま指を離さずに運べるようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>画面の端へ運ぶと続きが流れ、画面の外の位置へも移せるようにしました</li>
+  <li>タブとブックマークの並べ替えで、並びや行がずれる不具合を直しました</li>
 </ul>
 </div>
 <div class="card upd" data-w>
-<p><strong>変わった点</strong></p>
+<p><strong>画像の保存</strong></p>
+<ul role="list">
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>「画像を保存」を、押した順に保存し、保存中の同じ画像は重ねて保存しないようにしました</li>
+  <li class="req"><span class="req-mark" aria-hidden="true">★</span><span class="vh">ご要望に対応：</span>保存中であることを表示し、アプリを離れても少しの間は保存を続けるようにしました</li>
+</ul>
+</div>
+<div class="card upd" data-w>
+<p><strong>そのほかの改善と不具合の修正</strong></p>
 <ul>
-  <li>安全のため、ページの中のリンクなどで別のページへ移るときは、新しいページが表示され始めてから、アドレスバーが切り替わるようにしました（入力したアドレス・ブックマーク・戻る / 進むのボタンは、今までどおりすぐに切り替わります）</li>
-  <li>サイトのダーク表示で暗くしているページでは、リンクや画像をほかのアプリへドラッグできなくなりました（主に iPad）</li>
-  <li>（Pro）「バックグラウンドで再生」がオンのとき、動画を一時停止しても、ほかのアプリの音楽は自動では再開しなくなりました（音楽のアプリで再生を押すと鳴ります）</li>
+  <li>ページ内リンクが途中で止まる不具合を直しました</li>
+  <li>読み込みが終わらないことがある不具合を直しました</li>
+  <li>戻る・進むがおかしくなることがある不具合を直しました</li>
+  <li>ページ内検索で、見せられない場所の一致を数えないようにし、検索語をタブごとに覚えるようにしました</li>
+  <li>タブを閉じる場所へ運んで閉じると、残りのタブが滑って詰まるようにしました</li>
+  <li>タブグループの画面を、持ち上げたタブや表示中のタブの所で開くようにしました</li>
+  <li>画面の小さい iPhone で、検索候補が隠れないように、キーボードの上のバーを小さくしました</li>
 </ul>
 </div>
 </div>
@@ -1230,6 +1214,14 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <summary>Q. ダウンロードしたファイルはどこにありますか？</summary>
 <p>A. iOS の「ファイル」App &gt; このiPhone内 &gt; Bifrost &gt; Downloads で閲覧できます。</p>
 </details>
+<details>
+<summary>Q. 「画像を保存」の保存中に、アプリを終了するとどうなりますか？</summary>
+<p>A. 保存中にアプリを終了すると、残りは保存されません。</p>
+<ul>
+<li>「画像を保存」は、押した順に「写真」へ保存します（バージョン 1.19.1 から）。保存中の枚数は、画面の上と、メニューの「ダウンロード」の一覧に出ます。</li>
+<li>ほかのアプリに切り替えても、少しの間は保存を続けます。長く離れたときは、Bifrost に戻ってから、残りを保存します。</li>
+</ul>
+</details>
 </div>
 <div class="faq-group" data-w>
 <h3 id="表示と広告ブロック">表示と広告ブロック</h3>
@@ -1331,7 +1323,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <summary>Q. アプリが外部に送る情報はありますか？</summary>
 <p>A. 閲覧しているページの内容や、履歴・ブックマークの一覧を、開発者や第三者に送ることはありません（Pro の iCloud 同期をオンにしたときに、あなた自身の iCloud に保存する場合を除きます）。開発者はアプリのためのサーバーを持っていません。アプリ自身が行う通信は次の 9 つです。</p>
 <ul>
-<li>検索候補: アドレスバーと、いつものサイトの検索窓に入力中の文字を Google に送って候補を取得します</li>
+<li>検索候補: アドレスバーに入力中の文字を Google に送って候補を取得します</li>
 <li>トレンド: いつものサイトの上部に出す見出しを Yahoo! ニュースから取得します（Pro の X トレンドでは X から。バージョン 1.13 までは、X から取れないときにトレンドの一覧サイト getdaytrends.com を読み取ります）</li>
 <li>サイトのアイコン: ブックマーク・履歴・タブなどに出すアイコンを、サイト名（ホスト名）を元に Google のアイコン取得サービスから取得します。そのため、表示したサイトの名前は Google に伝わります（バージョン 1.14 以降、プライベートモードのタブでは取得しません）</li>
 <li>広告ブロックのフィルタ: 週に 1 回、フィルタの一覧を配布元（AdGuard・GitHub・EasyList）から取得します</li>
@@ -1380,7 +1372,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <!-- verbatim:requests -->
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Requests</p>
-<h2 id="requests">ご要望への対応状況（<span class="nw" data-w>2026-12-07</span> 時点）</h2>
+<h2 id="requests">ご要望への対応状況（<span class="nw" data-w>2026-12-12</span> 時点）</h2>
 <p>要望・不具合のフォームなどでいただいた、機能のご要望と、いまの状況です（お名前などは載せていません）。「対応予定」は、次のアップデートに入る予定のもの、「検討中」は、時期が決まっていないものです。ブックマークの引き継ぎについては、<a href="#opinions">ご意見を募集しています</a>。ご要望は、<a href="#support">サポート・お問い合わせ</a>からお送りください。</p>
 </div>
 <div class="status-grid" data-w>
@@ -1396,6 +1388,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
   <li>iPhone Duo（折りたたみ）への対応（Bifrost は、バージョン 1.18.1 から iOS 27.1 の開発環境で作っていますが、iPhone Duo の実機では確かめられていません。内側の画面に合わせた配置は検討中です。使いにくい所があれば、どの画面で、どうなるかをお知らせください）</li>
   <li>Android 版（いまは iPhone / iPad 向けです。ご要望が数多く寄せられたときや、Sleipnir の Android 版が終了したり、仕様が大きく変わったときに、対応を検討します）</li>
   <li>ダーク表示の色調を、画像や動画に掛けないようにする（バージョン 1.19 では、画像の色味を元に近づけるところまでで、動画には掛かります）</li>
+  <li>回線が遅いときの「画像を保存」の改善（バージョン 1.19.1 で、押した順に保存し、保存中であることを表示するようにしました。回線が遅いときに、保存に時間がかかる点は、改善を検討しています）</li>
 </ul>
 </div>
 <div class="card status st-no" data-w>
@@ -1459,7 +1452,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <!-- verbatim:bug-status -->
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Bug reports</p>
-<h2 id="bug-status">不具合のご報告への対応状況（<span class="nw" data-w>2026-12-07</span> 時点）</h2>
+<h2 id="bug-status">不具合のご報告への対応状況（<span class="nw" data-w>2026-12-12</span> 時点）</h2>
 <p>要望・不具合のフォームなどでいただいた、不具合のご報告と、いまの状況です（お名前などは載せていません）。新しい症状や、起きる条件が分かったときは、<a href="#support">サポート・お問い合わせ</a>からお送りください。診断ログを添えていただけると助かります（<a href="#bug-report">不具合を報告するときは、何を伝えればよいですか？</a>）。</p>
 </div>
 <div class="status-grid" data-w>
@@ -1474,6 +1467,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
   <li>動画の再生が、すぐ止まることがある（バージョン 1.19 で、「バックグラウンドで再生」がオンのときに、再生し直したり音を出したりすると止まる不具合は直しました。それでも止まる場合は、どのサイトか、広告が出ていたか、止まるまでの時間を教えてください）</li>
   <li>下に引いても、タブが閉じないことがある（原因の候補を、よくある質問の「<a href="#tab-wont-close">タブが閉じないことがあります。</a>」に書きました）</li>
   <li>Google の画像検索などから戻るときに、Bifrost ではなく Chrome が起動することがある（再現できていません。バージョン 1.17 から、ページが Chrome などのリンクを開こうとしたときは、そのリンクのページを Bifrost の中で開くようにしました。画面の左上の「◀ Chrome」のようなボタンを押した場合の説明は、よくある質問の「<a href="#chrome-launched">ページを戻ろうとしたら、Chrome など別のアプリが開きました。</a>」に書きました。それでも起動するときは、起動したアプリのアイコンと、押した「戻る」を教えてください）</li>
+  <li>ダーク表示の色調で、「画像にも掛ける」をオフにしても、画像がセピアになったり、白黒が反転したりする（バージョン 1.19 の機能について、ご報告をいただきました。原因を調べています。起きるページと、色調の値を教えてください）</li>
 </ul>
 </div>
 </div>
@@ -1514,7 +1508,7 @@ details.more > p { margin: 4px 0 8px; padding: 14px 16px; border-radius: 14px; b
 <div class="sec-head" data-w>
 <p class="eyebrow" data-deco aria-hidden="true">Privacy</p>
 <h2 id="privacy-policy">Privacy Policy</h2>
-<p>Last updated: 2026-12-07</p>
+<p>Last updated: 2026-12-12</p>
 </div>
 <div class="policy" data-w>
 <p>Bifrost (the “App”) is a web browser developed for iOS.</p>
@@ -1542,7 +1536,7 @@ information in your comment. Google Forms is operated by Google under Google’s
 <p>To provide some features, the App itself contacts the following services. Apart from the purchase check, iCloud Sync and the cookies described under New Articles below, no information that
 identifies your device or account is attached.</p>
 <ul>
-  <li><strong>Search suggestions</strong>: the text you are typing in the address bar or in the search box of the home screen is sent to Google
+  <li><strong>Search suggestions</strong>: the text you are typing in the address bar is sent to Google
 to fetch suggestions.</li>
   <li><strong>Site icons</strong>: the host names of sites shown in bookmarks, history, tabs and similar lists are sent to Google’s favicon
 service to fetch their icons. From version 1.14, icons are not fetched for tabs in Private Mode.</li>
